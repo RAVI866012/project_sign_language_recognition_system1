@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Unified Sign Language Detection API</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Unified Sign Language Detection API: real-time ASL/ISL detection, session management, and text output." />
+</head>
+<body>
+<header class="site-header">
+  <a href="index.html" class="brand">
+    <img src="assets/logo.svg" class="logo" alt="Logo" />
+    <span>Unified SL Detection API</span>
+  </a>
+  <nav class="nav">
+    <a href="docs.html">API Docs</a>
+    <a href="quickstart.html">Quickstart</a>
+    <a href="demo.html">Live Demo</a>
+    <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">🌗</button>
+  </nav>
+</header>
+
+<main class="container hero">
+  <section>
+    <h1>Real-time Sign Language to Text</h1>
+    <p class="lede">A simple, powerful API for ASL/ISL detection with session management, logs, and statistics. Built for developers and accessibility products.</p>
+    <div class="cta-row">
+      <a class="btn primary" href="quickstart.html">Get Started</a>
+      <a class="btn" href="docs.html">Read the Docs</a>
+    </div>
+    <ul class="feature-grid">
+      <li><h3>Multi-language</h3><p>ASL and ISL support with Random Forest and LSTM models.</p></li>
+      <li><h3>Session-first</h3><p>Start/stop detection, poll progress, and retrieve final text.</p></li>
+      <li><h3>Simple REST</h3><p>Clean endpoints for detection, logs, statistics, and model info.</p></li>
+      <li><h3>Demo-ready</h3><p>Webcam upload, timeline overlay, and mock responses to try now.</p></li>
+    </ul>
+  </section>
+
+  <section class="code-sample">
+    <h2>One call to start</h2>
+<pre>
+POST /start_detection
+{
+  "language": "ASL"
+}
+
+Response:
+{
+  "status": "started",
+  "message": "Detection initialized for ASL"
+}
+</pre>
+    <a class="btn" href="docs.html">Explore endpoints →</a>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p>Built by Julius. Help: team@julius.ai</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>

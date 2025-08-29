@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Quickstart — Unified SL Detection</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="site-header">
+  <a href="index.html" class="brand">
+    <img src="assets/logo.svg" class="logo" alt="Logo" />
+    <span>Unified SL Detection API</span>
+  </a>
+  <nav class="nav">
+    <a href="docs.html">API Docs</a>
+    <a class="active" href="quickstart.html">Quickstart</a>
+    <a href="demo.html">Live Demo</a>
+    <button id="themeToggle" class="theme-toggle">🌗</button>
+  </nav>
+</header>
+
+<main class="container">
+  <h1>Quickstart</h1>
+  <ol>
+    <li>Start detection for your language.</li>
+    <li>Poll for status.</li>
+    <li>Get the final text.</li>
+  </ol>
+
+<h2>curl</h2>
+<pre>
+curl -X POST https://api.example.com/start_detection \
+  -H "Content-Type: application/json" \
+  -d '{"language":"ASL"}'
+</pre>
+
+<h2>Python</h2>
+<pre>
+import requests
+BASE_URL = "https://api.example.com"
+
+r = requests.post(BASE_URL + "/start_detection", json={"language": "ASL"})
+print(r.json())
+</pre>
+
+<h2>JavaScript</h2>
+<pre>
+await fetch(BASE_URL + "/start_detection", {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify({ language: "ASL" }),
+});
+</pre>
+</main>
+
+<footer class="site-footer"><p>Built by Julius</p></footer>
+<script src="app.js"></script>
+</body>
+</html>

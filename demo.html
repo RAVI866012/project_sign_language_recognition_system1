@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Live Demo — Unified SL Detection</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header class="site-header">
+  <a href="index.html" class="brand">
+    <img src="assets/logo.svg" class="logo" alt="Logo" />
+    <span>Unified SL Detection API</span>
+  </a>
+  <nav class="nav">
+    <a href="docs.html">API Docs</a>
+    <a href="quickstart.html">Quickstart</a>
+    <a class="active" href="demo.html">Live Demo</a>
+    <button id="themeToggle" class="theme-toggle">🌗</button>
+  </nav>
+</header>
+
+<main class="container demo">
+  <h1>Live Demo</h1>
+  <div class="demo-controls">
+    <label> Base URL <input id="baseUrl" value="https://api.example.com" /> </label>
+    <label> Language 
+      <select id="language"><option>ASL</option><option>ISL</option></select>
+    </label>
+    <button id="startBtn" class="btn primary">Start</button>
+    <button id="stopBtn" class="btn">Stop</button>
+    <button id="clearBtn" class="btn danger">Clear</button>
+  </div>
+  <div class="status-area">
+    <p><strong>Word:</strong> <span id="word">—</span></p>
+    <p><strong>Sentence:</strong> <span id="sentence">—</span></p>
+    <p><strong>Progress:</strong> <span id="progress">idle</span></p>
+    <p><strong>Final Text:</strong> <span id="finalText">—</span></p>
+  </div>
+</main>
+
+<footer class="site-footer"><p>Built by Julius</p></footer>
+<script src="app.js"></script>
+</body>
+</html>
